@@ -7,6 +7,8 @@ import { Toaster } from "@/components/ui/sonner";
 import { siteConfig } from "@/lib/site";
 import { Suspense } from "react";
 
+import { Analytics } from "@vercel/analytics/next";
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -65,6 +67,7 @@ export default function RootLayout({
             <Toaster richColors />
           </ThemeProvider>
         </Suspense>
+        <Analytics />
       </body>
     </html>
   );
